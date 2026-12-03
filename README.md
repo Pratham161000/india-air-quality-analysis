@@ -102,4 +102,4 @@ Open the notebook in Colab, upload `city_day.csv` (or mount Drive and change the
 
 ---
 
-Pratham Buddhadev | [LinkedIn](ADD-LINK) | [GitHub](ADD-LINK)
+Pratham Buddhadev | [LinkedIn](https://lnkd.in/p/d9vUz-Ky)
