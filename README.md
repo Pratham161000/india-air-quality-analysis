@@ -2,7 +2,7 @@
 
 I did the "National Air Quality" project in my Coding Ninjas data analysis course, but the course only gives a small sample of the data. I wanted to see what happens on the full dataset, so I redid it from scratch and went further: more cities, more years, and a closer look at the lockdown period.
 
-Everything is in one Google Colab notebook: [open it here](ADD-YOUR-COLAB-LINK-HERE)
+Everything is in one Google Colab notebook: [open it here](https://colab.research.google.com/drive/1an8MQhSv47k6BdAy0Do00rllqUgPfR3z?usp=sharing)
 
 Tools: Python (pandas, numpy, matplotlib, seaborn) and Google Colab. I used online Excel for a quick look at the raw file.
 
